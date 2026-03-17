@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #6a82fb, #fc5c7d);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 40px 20px;
+    background: rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 36px;
+}
+
+.typing {
+    font-size: 18px;
+}
+
+/* Sections */
+section {
+    margin: 20px;
+    padding: 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+/* Skills */
+.skill-box {
+    display: inline-block;
+    margin: 8px;
+    padding: 8px 12px;
+    background: #ff8a9b;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+.skill-box:hover {
+    transform: scale(1.05);
+}
+
+/* Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: 0.8s;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer {
+    margin-top: 20px;
+    padding: 10px;
+}
